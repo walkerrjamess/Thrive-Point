@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Thrive Point</title>
+    <meta name="description" content="Contact Thrive Point for personalized pharmacy and wellness consultations. Get answers to your questions about compounding, Red Light Therapy, and our services.">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand-link">
+                <h1 class="brand">Thrive Point</h1>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <nav id="primary-nav" class="primary-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="therapies.html" class="nav-link">Therapies</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">Ready to start your personalized wellness journey?</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info" data-reveal>
+                        <h2>Get in Touch</h2>
+                        <p>All patient inquiries are responded to within one business day. We're here to answer your questions about our services, discuss your wellness goals, and help you determine the best approach for your individual needs.</p>
+                        <div class="contact-email">
+                            <h3>Email Us</h3>
+                            <a href="mailto:contact@thrivepoint.com" class="email-link">contact@thrivepoint.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container" data-reveal>
+                        <form class="contact-form" id="contact-form" action="mailto:contact@thrivepoint.com" method="post" enctype="text/plain">
+                            <h2>Send us a Message</h2>
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject *</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                                <button type="reset" class="btn btn-secondary">Clear Form</button>
+                            </div>
+                            <div id="form-alert" class="form-alert" role="alert" style="display: none;"></div>
+                        </form>
+                    </div>
+                </div>
+
+                <section class="faq-section" data-reveal>
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-list">
+                        <details class="faq-item">
+                            <summary>Can you compound medications for children with specific allergies or sensitivities?</summary>
+                            <p>Yes, pediatric compounding is one of our specialties. We can create medications in child-friendly flavors, adjust dosages for weight-based needs, eliminate allergenic ingredients like dyes or preservatives, and prepare alternative delivery methods such as topical gels or liquid formulations. Our pharmacists work closely with pediatricians to ensure safety and effectiveness for young patients.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>How do I schedule Red Light Therapy sessions?</summary>
+                            <p>Red Light Therapy sessions can be scheduled through our contact form or by calling directly. We typically recommend an initial consultation to assess your needs and develop a treatment plan. Sessions are usually scheduled in packages and can be coordinated with your pharmacy visits for convenience. Our team will work with your schedule and treatment timeline to optimize results.</p>
+                        </details>
+                        <details class="faq-item">
+                            <summary>Do you offer shipping for prescriptions and compounds?</summary>
+                            <p>Yes, we provide secure shipping options for both traditional prescriptions and custom compounds. Temperature-sensitive medications are shipped with appropriate cooling methods, and we use tracked, insured shipping to ensure safe delivery. Local delivery may also be available depending on your location. Shipping costs and timelines vary based on the medication type and destination.</p>
+                        </details>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h4>Thrive Point</h4>
+                <p>Personalized pharmacy & wellness</p>
+            </div>
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="therapies.html">Therapies</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="footer-contact">
+                <a href="mailto:contact@thrivepoint.com">contact@thrivepoint.com</a>
+                <p>&copy; <span id="current-year">2025</span> Thrive Point — personalized pharmacy & wellness</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
